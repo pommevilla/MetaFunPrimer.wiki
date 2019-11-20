@@ -1,3 +1,5 @@
+The branching model used on this repo borrows heavily from the model outlined by the article [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/) and by the development process outlined by [stan-dev](https://github.com/stan-dev/stan/wiki/Dev:-Git-Process), although there are some minor differences in the execution.
+
 # Main ideas:
 
 - There are two permanent branches
