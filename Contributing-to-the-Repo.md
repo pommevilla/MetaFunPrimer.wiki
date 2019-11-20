@@ -1,6 +1,6 @@
 # Main ideas:
 
-- There are two permanent branches. 
+- There are two permanent branches
 	- The **master** branch reflects the last stable release of the product. 
 	- The **development** branch is where work is done
 
