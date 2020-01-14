@@ -30,9 +30,9 @@ The last `git push` command sets up a remote version of the new `issue-x` branch
 
 ### A word about naming branches
 
-You can use whatever naming convention you like. I personally choose to have the branches named after issues. This way we can track who is working on what issue, we can more clearly lay out who is working on what files (minimizing merge conflicts), and we can more clearly lay out expectations. 
+_As much as possible, name new branches after issues. For example, if something along the lines of `dev/issue-6`. This way, we can track who is working on what issue, we can more clearly lay out who is working on what files (minimizing merge conflicts), and we can more clearly lay out expectations._
 
-It doesn't always make sense to name a branch after an issue. For example, if you're developing a new feature for your project, or if you're hotfixing an issue. In the case of adding a new feature, I name the branch something like `feature-new_feature`. Hotfixing is a bit different, as will be explained in the next section.
+_It doesn't always make sense to name a branch after an issue. For example, if you're developing a new feature, or if you're hotfixing an issue. In the case of adding a new feature, I name the branch something like `feature/new_feature`. Hotfixing is a bit different, as will be explained in the next section._
 
 Now that the new branch is set up, code and document as usual. After you have all your changes committed and your working directory is clean, and run your unit tests. Then, *still on your feature branch*:
 
@@ -54,7 +54,7 @@ This will push your changes to the remote branch.
 
  Now go to the repo on github.com and open a pull request. In the body of the pull request, put a [link to the issue](https://help.github.com/en/github/writing-on-github/autolinked-references-and-urls#issues-and-pull-requests) that you were working on, address the sections in the original pull request, and document how you tested the changes (in the future I will implement automated testing, either by [Travis CI](https://travis-ci.org/) or [github apps](https://developer.github.com/apps/quickstart-guides/creating-ci-tests-with-the-checks-api/)). Before you submit the pull request, **make sure to switch the base branch to development**.
 
-Then the person in charge of managing the repo (I recommend just having one person do this) will verify the pull request. Verify that the pull request has **development** as the base branch. If not, you are able to change the base branch at this point. If everything looks good, accept the pull request, and delete the remote branch.
+At this point, an admin will verify the pull request. Verify that the pull request has **development** as the base branch. If not, you are able to change the base branch at this point. If everything looks good, accept the pull request, and delete the remote branch.
 
 ## After a successful pull
 
