@@ -10,7 +10,7 @@ The branching model used on this repo borrows heavily from the model outlined by
 	- Development of new features is done by creating a new branch from development, making your changes on that branch, then merging it back in to the development branch. 
 	- When you are ready for a new release, merge the changes from development into the master branch via a release branch.
 
-# Adding a new feature into the development branch:
+# Adding a new feature into the development branch
 
 Make changes to the development branch by branching off of the development branch.  
 
