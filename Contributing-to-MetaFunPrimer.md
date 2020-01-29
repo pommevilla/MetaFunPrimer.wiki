@@ -15,7 +15,7 @@ The branching model used on this repo borrows heavily from the model outlined by
 Make changes to the development branch by branching off of the development branch.  
 
     # Switch to development branch
-    git checkout develop 
+    git checkout development
 
     # Pull changes to make sure you have the latest changes 
     git pull
