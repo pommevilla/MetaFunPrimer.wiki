@@ -67,7 +67,7 @@ After the feature branch is successfully pulled into the development branch, go 
     git pull
 
     # Delete the feature branch
-    git checkout -d issue-x
+    git branch -d issue-x
 
 After all of this, you've successfully added code to the development branch.
 
