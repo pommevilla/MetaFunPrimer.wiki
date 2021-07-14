@@ -34,7 +34,7 @@ _As much as possible, name new branches after issues. For example, if something 
 
 _It doesn't always make sense to name a branch after an issue. For example, if you're developing a new feature, or if you're hotfixing an issue. In the case of adding a new feature, I name the branch something like `feature/new_feature`. Hotfixing is a bit different, as will be explained in the next section._
 
-Now that the new branch is set up, code and document as usual. After you have all your changes committed and your working directory is clean, and run your unit tests. Then, **still on your feature branch**:
+Now that the new branch is set up, code and document as usual. After you have all your changes committed and your working directory is clean, run your unit tests. Then, **still on your feature branch**:
 
     # Update your local development branch to most current version of development branch
     git pull origin development
